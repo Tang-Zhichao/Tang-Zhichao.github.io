@@ -18,7 +18,7 @@ jobs:
           fetch-depth: 0
 
       - name: Build only
-        uses: shalzz/zola-deploy-action@v0.20.0
+        uses: shalzz/zola-deploy-action@v0.23.6
         env:
           BUILD_ONLY: true
 
@@ -33,7 +33,7 @@ jobs:
           fetch-depth: 0
 
       - name: Build and deploy
-        uses: shalzz/zola-deploy-action@v0.20.0
+        uses: shalzz/zola-deploy-action@v0.23.6
         env:
           PAGES_BRANCH: gh-pages
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
