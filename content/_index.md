@@ -20,6 +20,6 @@ template = "home.html"
 </style>
 
 <div class="homepage-hero">
-    <h1 class="homepage-hero-title">唐指朝</h1>
-    <p class="homepage-hero-subtitle">The homepage of Zhichao Tang</p>
+    <h1 class="homepage-hero-title">Homepage of</h1>
+    <p class="homepage-hero-subtitle">Zhichao Tang (唐指朝)</p>
 </div>
