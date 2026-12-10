@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+      <title>Tang-Zhichao</title>
+      <link>https://Tang-Zhichao.github.io</link>
+      <description></description>
+      <generator>Zola</generator>
+      <language>en</language>
+      <atom:link href="https://Tang-Zhichao.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+      <lastBuildDate>Mon, 23 Feb 2026 00:00:00 +0000</lastBuildDate>
+      <item>
+          <title>Algebraic monodromy groups and the Mumford--Tate conjecture for hyper-Kähler varieties</title>
+          <pubDate>Mon, 23 Feb 2026 00:00:00 +0000</pubDate>
+          <author>Zhichao Tang</author>
+          <link>https://Tang-Zhichao.github.io/publications/semisimple-mt/</link>
+          <guid>https://Tang-Zhichao.github.io/publications/semisimple-mt/</guid>
+          <description xml:base="https://Tang-Zhichao.github.io/publications/semisimple-mt/">&lt;p&gt;With Haitao Zou&lt;/p&gt;
+&lt;p&gt;Abstract:
+We study the $\ell$-adic algebraic monodromy groups of hyper-Kähler varieties over finitely generated fields of characteristic zero. We prove that, under the comparison isomorphism, the connected monodromy group of total cohomology is the direct product of the Mumford--Tate group and the unipotent radical, and that this radical is the identity component of the kernel of the projection to degree two. Consequently, the Mumford--Tate conjecture holds after semisimplification in every cohomological degree, without any restriction on the deformation type. The remaining semisimplicity is proved in subsequent work of Kazuhiro Ito and the second-named author, which builds on this structure theorem. The main new ingredient is a rigidity argument for Hodge cocharacters based on the graded cohomology algebra. As applications, we prove the Type I case of the $\ell$-adic Nagai conjecture and extend the theorem of Hui and Larsen on the maximality of Galois images from degree two to total cohomology.&lt;/p&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://arxiv.org/abs/2602.19835&quot;&gt;arXiv:2602.19835&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;[v1] 2026-02-23&lt;/li&gt;
+&lt;li&gt;[v2] 2026-08-28&lt;/li&gt;
+&lt;li&gt;[v3] 2026-12-08&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+      </item>
+      <item>
+          <title>Derived isogenies between abelian varieties</title>
+          <pubDate>Sun, 26 Oct 2025 00:00:00 +0000</pubDate>
+          <author>Zhiyuan Li</author>
+          <link>https://Tang-Zhichao.github.io/publications/abelian-derived/</link>
+          <guid>https://Tang-Zhichao.github.io/publications/abelian-derived/</guid>
+          <description xml:base="https://Tang-Zhichao.github.io/publications/abelian-derived/">&lt;p&gt;With Zhiyuan Li and Ziwei Lu&lt;/p&gt;
+&lt;p&gt;Abstract:
+In this paper, we establish a derived Torelli Theorem for twisted abelian varieties. Starting from this, we explore the relation between derived isogenies and classical isogenies.  We show that two abelian varieties of dimension $\geq 2$ are derived isogenous if and only if they are principally isogenous over fields of characteristic zero. This generalized the result for abelian surfaces and completely solves the question raised in &lt;a rel=&quot;external&quot; href=&quot;https://arxiv.org/abs/2108.08710&quot;&gt;LZ25&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://arxiv.org/abs/2510.22612&quot;&gt;arXiv:2510.22612&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;[v1] 2025-10-26&lt;/li&gt;
+&lt;li&gt;[v2] 2025-12-24&lt;/li&gt;
+&lt;li&gt;[v3] 2026-06-29&lt;/li&gt;
+&lt;li&gt;[v4] 2026-11-04&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://doi.org/10.1016/j.aim.2026.111379&quot;&gt;Advances in Mathematics, Volume 507, Part B, 2026&lt;/a&gt;&lt;/p&gt;
+</description>
+      </item>
+      <item>
+          <title>Notes on o-minimal structures</title>
+          <pubDate>Mon, 01 Sep 2025 00:00:00 +0000</pubDate>
+          <author>Unknown</author>
+          <link>https://Tang-Zhichao.github.io/notes/o-minimal/</link>
+          <guid>https://Tang-Zhichao.github.io/notes/o-minimal/</guid>
+          <description xml:base="https://Tang-Zhichao.github.io/notes/o-minimal/">&lt;p&gt;In autumn of 2025, one of the topics of the learning seminar is the boundedness and b-semiampleness conjecture.
+Recent progress on these topics (check the notes for details) make use of o-minimality,
+which is a notion from model theory.&lt;/p&gt;
+&lt;p&gt;Here is some notes on o-minimality.
+Currently these topics are not covered,
+and future changes may occur when these are covered in the seminar.&lt;/p&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://github.com/Tang-Zhichao/o-minimality&quot;&gt;Notes on o-minimality&lt;/a&gt;, with Zaiyuan Chen&lt;/p&gt;
+</description>
+      </item>
+      <item>
+          <title>Projective equivalence of smooth hypersurfaces via cyclic covers</title>
+          <pubDate>Wed, 06 Aug 2025 00:00:00 +0000</pubDate>
+          <author>Zhiyuan Li</author>
+          <link>https://Tang-Zhichao.github.io/publications/hypersurface/</link>
+          <guid>https://Tang-Zhichao.github.io/publications/hypersurface/</guid>
+          <description xml:base="https://Tang-Zhichao.github.io/publications/hypersurface/">&lt;p&gt;With Zhiyuan Li&lt;/p&gt;
+&lt;p&gt;Abstract:
+In this paper,  under the characteristic assumptions stated in Theorem 1.1, we prove that for any smooth hypersurface $Y$ of degree $d$ in $\mathbb{P}^{n+1}_k$, the cyclic $d$-fold cover $\widetilde{Y} \to \mathbb{P}^{n+1}_k$ branched along $Y$ completely characterizes $Y$ up to projective equivalence. This solves a question asked by Huybrechts in [&lt;a rel=&quot;external&quot; href=&quot;https://doi.org/10.1017/9781009280020&quot;&gt;Huy23&lt;/a&gt;, $\S \mathbf{1}.5.6$].&lt;/p&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://arxiv.org/abs/2508.04336&quot;&gt;arXiv:2508.04336&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;[v1] 2025-08-06&lt;/li&gt;
+&lt;li&gt;[v2] 2025-10-25&lt;/li&gt;
+&lt;li&gt;[v3] 2026-12-07&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://doi.org/10.1090/proc/17904&quot;&gt;Proc. Amer. Math. Soc. 155 (2027), 589-594&lt;/a&gt;&lt;/p&gt;
+</description>
+      </item>
+      <item>
+          <title>Notes on the Hodge conjecture of abelian varieties</title>
+          <pubDate>Tue, 10 Jun 2025 00:00:00 +0000</pubDate>
+          <author>Unknown</author>
+          <link>https://Tang-Zhichao.github.io/notes/abelian-hodge/</link>
+          <guid>https://Tang-Zhichao.github.io/notes/abelian-hodge/</guid>
+          <description xml:base="https://Tang-Zhichao.github.io/notes/abelian-hodge/">&lt;p&gt;In spring of 2025, the topic of the learning seminar is the &lt;a rel=&quot;external&quot; href=&quot;https://arxiv.org/abs/2502.03415&quot;&gt;recent work&lt;/a&gt; of Markman on Hodge conjecture of abelian varieties.
+In particular, he obtains the full Hodge conjecture for abelian varieties of dimension $4$.&lt;/p&gt;
+&lt;p&gt;Here is &lt;a href=&quot;/files/Note_on_Markman_s_example.pdf&quot;&gt;some notes&lt;/a&gt; on several sections of this work,
+which is covered by myself and contains the main prototypes and examples.&lt;/p&gt;
+</description>
+      </item>
+    </channel>
+</rss>
